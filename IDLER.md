@@ -1,5 +1,4 @@
 IDLER
 
-![arh drawio](https://user-images.githubusercontent.com/106525964/171639436-ecdcba4f-4d80-4fea-8c3f-aa0aa4f5b77c.png)
-
+![arch drawio](https://user-images.githubusercontent.com/106525964/172113227-8d12af83-0829-40fe-8e29-579f0090a606.png)
 
